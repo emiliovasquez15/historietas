@@ -112,5 +112,44 @@ color: #fff;
 padding: 10px 20px;
 text-decoration: none;
 border-radius: 5px;
+cursor: pointer;
+transition: background-color 0.3s;
+
+}
+
+.button.hover {
+
+
+background-color: #00a8e8;
+
+}
+
+
+#panel1:checked ~ #content-panel1
+#panel2:checked ~ #content-panel2
+#panel3:checked ~ #content-panel3
+#panel4:checked ~ #content-panel4
+#panel5:checked ~ #content-panel5{
+
+display:block;
+
+}
+
+@keyframe fadeIn {
+  from {
+
+opacity: 0;
+transform: translatey(20px)
+  } 
+
+  to {
+
+    opacity: 1;
+    transform: translatey(0px)
+      } 
+}
+
+imput[type="radio"] {
+display: none;
 
 }
